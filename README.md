@@ -1,7 +1,8 @@
 # blender shortcuts
 Control + alt + 0 mover camara posicion actual
 
-
+BLENDER REGLAS
+AL MODIFICAR UN OBJETO SE DEBE APLICAR LAS TRANSFORMACIONES
 
 
 ## Object Mode
