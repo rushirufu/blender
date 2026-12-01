@@ -1,4 +1,8 @@
 # blender shortcuts
+Control + alt + 0 mover camara posicion actual
+
+
+
 
 ## Object Mode
 1. G  # "Grab" – Mover el objeto
